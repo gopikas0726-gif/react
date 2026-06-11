@@ -1,0 +1,103 @@
+import React from "react";
+
+function App() {
+  return (
+    <div
+      style={{
+        minHeight: "100vh",
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        background: "#0f172a",
+        fontFamily: "Arial, sans-serif",
+      }}
+    >
+      <div
+        style={{
+          width: "320px",
+          background: "#ffffff",
+          borderRadius: "20px",
+          overflow: "hidden",
+          boxShadow: "0 10px 25px rgba(0,0,0,0.3)",
+          textAlign: "center",
+        }}
+      >
+        <div
+          style={{
+            height: "120px",
+            background:
+              "linear-gradient(135deg, #8b5cf6, #ec4899)",
+          }}
+        ></div>
+
+        <img
+          src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400"
+          alt="Girl"
+          style={{
+            width: "120px",
+            height: "120px",
+            borderRadius: "50%",
+            border: "5px solid white",
+            marginTop: "-60px",
+            objectFit: "cover",
+          }}
+        />
+
+        <div style={{ padding: "20px" }}>
+          <h2 style={{ margin: "10px 0", color: "#111827" }}>
+            Gopika
+          </h2>
+
+          <h4 style={{ color: "#8b5cf6", margin: "5px 0" }}>
+            React Intern
+          </h4>
+
+          <p style={{ color: "#6b7280", fontSize: "14px" }}>
+            Passionate about React, JavaScript,
+            HTML, CSS and creating beautiful
+            websites.
+          </p>
+
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "space-around",
+              marginTop: "20px",
+            }}
+          >
+            <div>
+              <h3>10+</h3>
+              <p>Projects</p>
+            </div>
+
+            <div>
+              <h3>5+</h3>
+              <p>Skills</p>
+            </div>
+
+            <div>
+              <h3>100%</h3>
+              <p>Learning</p>
+            </div>
+          </div>
+
+          <button
+            style={{
+              marginTop: "20px",
+              padding: "10px 25px",
+              background: "#8b5cf6",
+              color: "white",
+              border: "none",
+              borderRadius: "10px",
+              cursor: "pointer",
+            }}
+          >
+            Follow Me
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default App;
